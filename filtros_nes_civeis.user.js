@@ -26,6 +26,8 @@
         '#PGE_RepInt [n]',
         '#PGE_Ext [f]',
         '#PGE_RepExtra [s] [f]',
+        '[CEEE',
+        'PARTICIPACOES]',
         '[f] audiencia', // <-- A separação visual ocorrerá antes deste item
         '[f] oitiva',
         '#pge_repint audiencia',
