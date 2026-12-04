@@ -1,9 +1,9 @@
 // ==UserScript==
-// @name         Filtros Rápidos para NEs Cíveis (v2.3.1)
+// @name         Filtros Rápidos para NEs Cíveis (v2.3.3)
 // @namespace    http://tampermonkey.net/
-// @version      2.3.1
+// @version      2.3.3
 // @description  Adiciona botões de filtro. O botão do filtro ativo fica destacado e funciona como toggle. Adicionado espaçamento para agrupar filtros.
-// @author       Paulo (modificado por Gemini)
+// @author       Paulo 
 // @match        *://parla.pge.reders/app/nes_civeis*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=pge.rs.gov.br
 // @grant        none
@@ -16,8 +16,8 @@
 
     /**
      * Script para adicionar botões de filtro rápido na página 'nes_civeis'.
-     * VERSÃO 2.3
-     * - Cores para dif TJRS e TJRSDJEN
+     * VERSÃO 2.3.3
+     * - Adicionado filtros CEEE-PAR
      */
 
     const filters = [
