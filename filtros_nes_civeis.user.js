@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Filtros Rápidos para NEs Cíveis (v2.3.3)
+// @name         Filtros Rápidos para NEs Cíveis (v2.3.4)
 // @namespace    http://tampermonkey.net/
-// @version      2.3.3
+// @version      2.3.4
 // @description  Adiciona botões de filtro. O botão do filtro ativo fica destacado e funciona como toggle. Adicionado espaçamento para agrupar filtros.
 // @author       Paulo 
 // @match        *://parla.pge.reders/app/nes_civeis*
@@ -16,8 +16,8 @@
 
     /**
      * Script para adicionar botões de filtro rápido na página 'nes_civeis'.
-     * VERSÃO 2.3.3
-     * - Adicionado filtros CEEE-PAR
+     * VERSÃO 2.3.4
+     * - Adiciona separação pra CEEE
      */
 
     const filters = [
@@ -26,7 +26,7 @@
         '#PGE_RepInt [n]',
         '#PGE_Ext [f]',
         '#PGE_RepExtra [s] [f]',
-        '[CEEE',
+        '[CEEE', // <-- A separação visual ocorrerá antes deste item
         'PARTICIPACOES]',
         '[f] audiencia', // <-- A separação visual ocorrerá antes deste item
         '[f] oitiva',
@@ -103,7 +103,7 @@
             buttonWrapper.className = 'my-1 mr-1';
 
             // MELHORIA: Adiciona margem à esquerda para criar separação de grupo
-            if (filter === '[f] audiencia') {
+            if (filter === '[f] audiencia' || filter === '[CEEE') {
                 buttonWrapper.style.marginLeft = '16px';
             }
 
